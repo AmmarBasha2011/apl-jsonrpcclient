@@ -1,20 +1,20 @@
 {
-  "name": "jsonrpcclient",
-  "package": "jsonrpcclient",
-  "version": "1.0.0",
-  "title": "مكتبة jsonrpcclient — مكتبة jsonrpcclient للغة APL للغة APL",
-  "description": "مكتبة jsonrpcclient للغة APL. كلمات عربية للغة APL تلف حزمة jsonrpcclient.",
-  "entry": "jsonrpcclient_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jsonrpcclient"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jsonrpcclient"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jsonrpcclient"
+ "name": "jsonrpcclient",
+ "package": "jsonrpcclient",
+ "version": "1.0.0",
+ "title": "مكتبة jsonrpcclient للغة APL",
+ "description": "مكتبة jsonrpcclient للغة APL. كلمات عربية للغة APL تلف حزمة jsonrpcclient.",
+ "entry": "jsonrpcclient_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jsonrpcclient"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jsonrpcclient"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jsonrpcclient"
 }
