@@ -3,7 +3,7 @@
  "package": "jsonrpcclient",
  "version": "1.0.0",
  "title": "مكتبة jsonrpcclient للغة APL",
- "description": "مكتبة jsonrpcclient للغة APL. كلمات عربية للغة APL تلف حزمة jsonrpcclient.",
+ "description": "إرسال طلبات JSON-RPC وتحليل ردودها بأسماء عربية: الاستجابات وأخطاؤها.",
  "entry": "jsonrpcclient_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
